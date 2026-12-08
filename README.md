@@ -58,12 +58,12 @@ I build scalable, responsive web applications, from polished React/Next.js inter
 ### 🍔 MERN Food Ordering Website
 Full-stack online food ordering app with secure NextAuth authentication, dynamic menu browsing, shopping cart with Stripe checkout, and real-time order status updates via Stripe webhooks. Includes an admin panel for managing menus and categories.
 **Stack:** Next.js · React · Node.js · MongoDB · Stripe · NextAuth · Tailwind CSS
-[Live Demo](YOUR_FOOD_ORDERING_LIVE_LINK)
+[Live Demo](https://mern-food-ordering-website.vercel.app/)
 
 ### 🛒 MERN Stack E-commerce Platform
 Scalable, fully responsive e-commerce platform with JWT and cookie-based authentication and role-based access (Admin / User). Admin dashboard for products, orders, users, and sales analytics. PayPal and Stripe payments, and Cloudinary for optimized image management.
 **Stack:** MongoDB · Express.js · React.js · Node.js · Stripe · PayPal · Cloudinary
-[Live Demo](YOUR_ECOMMERCE_LIVE_LINK)
+[Live Demo](https://mern-shopping-ecommerce-qdwn.vercel.app/)
 
 ### 🍽️ Menu Management Restaurant System (DEPI Graduation Project)
 Restaurant menu management system with an admin dashboard for categories and menu items. Started on a JSON Server backend and was later upgraded to a Node.js/Express/MongoDB backend for better scalability and performance.
